@@ -1,0 +1,1 @@
+async function i(t,n,o,e){const a=new AbortController,s=setTimeout(()=>a.abort(),o);try{const r=await fetch(t,{...n,signal:a.signal}),c=await e(r);return{response:r,data:c}}finally{clearTimeout(s)}}function l(t,n,o){return i(t,n,o,e=>e.json())}export{i as a,l as t};

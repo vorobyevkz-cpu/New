@@ -1,0 +1,155 @@
+{
+  "39": {
+    "source": "plan-39.webp",
+    "sha256": "78c527e8a86fa78ec846d6b6119590796dd97e8809b0ca9fe35677ddc5ac85a4",
+    "width": 615,
+    "height": 747,
+    "output": "manual-plan-39.svg",
+    "viewBox": "0 0 477 637",
+    "method": "manual-vector"
+  },
+  "42": {
+    "source": "plan-42.webp",
+    "sha256": "0bb34f505f677a9a062a8dfc11eed6c07be450ba564bf40468c9fe58a6d4763a",
+    "width": 915,
+    "height": 650,
+    "output": "manual-plan-42.svg",
+    "viewBox": "0 0 1600 1600",
+    "method": "manual-vector"
+  },
+  "52": {
+    "source": "plan-52.webp",
+    "sha256": "6539d6c6517b33a046d75ecd3c99285faa082357f932fc3ed7c8b42c0a3f98d8",
+    "width": 637,
+    "height": 575,
+    "output": "manual-plan-52.svg",
+    "viewBox": "0 0 1600 1600",
+    "method": "manual-vector"
+  },
+  "63": {
+    "source": "plan-63.webp",
+    "sha256": "de61f842d735e89a261f241ac942b4b55150e2c6e17557bccccb9b932ef683a4",
+    "width": 631,
+    "height": 531,
+    "output": "manual-plan-63.svg",
+    "viewBox": "0 0 1600 1600",
+    "method": "manual-vector"
+  },
+  "70": {
+    "source": "plan-70.webp",
+    "sha256": "403e9d4ad82e2790275777d16889db0df8628dc8c0fd71486e54cd2617877095",
+    "width": 456,
+    "height": 460,
+    "output": "manual-plan-70.svg",
+    "viewBox": "0 0 862 825",
+    "method": "manual-vector"
+  },
+  "75": {
+    "source": "plan-75.webp",
+    "sha256": "0d673dfa07da92b2235b3afbe2868283023085e85476b27ea9b01b8b90a44b59",
+    "width": 458,
+    "height": 436,
+    "output": "manual-plan-75.svg",
+    "viewBox": "0 0 888 812",
+    "method": "manual-vector"
+  },
+  "99": {
+    "source": "plan-99.webp",
+    "sha256": "a100e182e16435389b02ef77a0c45f800a4d654fabb096ff2046eb7d997bd5b2",
+    "width": 487,
+    "height": 432,
+    "output": "manual-plan-99.svg",
+    "viewBox": "0 0 1028 877",
+    "method": "manual-vector"
+  },
+  "8889657011d14fd25c573b155e91ede2a7b394eb90640bf77949c5ba7e45fdae": {
+    "source": "8889657011d14fd25c573b155e91ede2a7b394eb90640bf77949c5ba7e45fdae.png",
+    "sha256": "8889657011d14fd25c573b155e91ede2a7b394eb90640bf77949c5ba7e45fdae",
+    "width": 4000,
+    "height": 4000,
+    "output": "manual-plan-8889657011d14fd25c573b155e91ede2a7b394eb90640bf77949c5ba7e45fdae.svg",
+    "viewBox": "0 0 1600 1600",
+    "method": "manual-vector"
+  },
+  "c09136ea5577cdb8c60bc6ee2257d75f39c93cb2ab042a0015692cbb606e1e6d": {
+    "source": "c09136ea5577cdb8c60bc6ee2257d75f39c93cb2ab042a0015692cbb606e1e6d.png",
+    "sha256": "c09136ea5577cdb8c60bc6ee2257d75f39c93cb2ab042a0015692cbb606e1e6d",
+    "width": 4000,
+    "height": 4000,
+    "output": "manual-plan-c09136ea5577cdb8c60bc6ee2257d75f39c93cb2ab042a0015692cbb606e1e6d.svg",
+    "viewBox": "0 0 1600 1600",
+    "method": "manual-vector"
+  },
+  "7659e6541835abc3192dc98f6175ddc50803f2c41779029e12435cea0a2dbbfb": {
+    "source": "7659e6541835abc3192dc98f6175ddc50803f2c41779029e12435cea0a2dbbfb.png",
+    "sha256": "7659e6541835abc3192dc98f6175ddc50803f2c41779029e12435cea0a2dbbfb",
+    "width": 1028,
+    "height": 877,
+    "output": "manual-plan-7659e6541835abc3192dc98f6175ddc50803f2c41779029e12435cea0a2dbbfb.svg",
+    "viewBox": "0 0 1028 877",
+    "method": "manual-vector"
+  },
+  "482daaf16c46272d3c6a81c74cf0fb5707fa10a49532e65a7320320e9de8baa8": {
+    "source": "482daaf16c46272d3c6a81c74cf0fb5707fa10a49532e65a7320320e9de8baa8.png",
+    "sha256": "482daaf16c46272d3c6a81c74cf0fb5707fa10a49532e65a7320320e9de8baa8",
+    "width": 4000,
+    "height": 4000,
+    "output": "manual-plan-482daaf16c46272d3c6a81c74cf0fb5707fa10a49532e65a7320320e9de8baa8.svg",
+    "viewBox": "0 0 1600 1600",
+    "method": "manual-vector"
+  },
+  "66389c2db7bb72a28cb61232a6113f0d349510f8f80158e8affc18273ab83b9d": {
+    "source": "66389c2db7bb72a28cb61232a6113f0d349510f8f80158e8affc18273ab83b9d.png",
+    "sha256": "66389c2db7bb72a28cb61232a6113f0d349510f8f80158e8affc18273ab83b9d",
+    "width": 4000,
+    "height": 4000,
+    "output": "manual-plan-66389c2db7bb72a28cb61232a6113f0d349510f8f80158e8affc18273ab83b9d.svg",
+    "viewBox": "0 0 1600 1600",
+    "method": "manual-vector"
+  },
+  "0f7886b22eb8d439ea65a56e7512597052cb0275db0143df60122c6a73e60426": {
+    "source": "0f7886b22eb8d439ea65a56e7512597052cb0275db0143df60122c6a73e60426.png",
+    "sha256": "0f7886b22eb8d439ea65a56e7512597052cb0275db0143df60122c6a73e60426",
+    "width": 4000,
+    "height": 4000,
+    "output": "manual-plan-0f7886b22eb8d439ea65a56e7512597052cb0275db0143df60122c6a73e60426.svg",
+    "viewBox": "0 0 1600 1600",
+    "method": "manual-vector"
+  },
+  "286d2d9e3588a93a966d15730c367ea58e7d5fdd8a69a85cad9d6c1452f90b8b": {
+    "source": "286d2d9e3588a93a966d15730c367ea58e7d5fdd8a69a85cad9d6c1452f90b8b.png",
+    "sha256": "286d2d9e3588a93a966d15730c367ea58e7d5fdd8a69a85cad9d6c1452f90b8b",
+    "width": 4000,
+    "height": 4000,
+    "output": "manual-plan-286d2d9e3588a93a966d15730c367ea58e7d5fdd8a69a85cad9d6c1452f90b8b.svg",
+    "viewBox": "0 0 1600 1600",
+    "method": "manual-vector"
+  },
+  "3c6e3a46492cf01024bcf0ce9a8eabb1faeec5c3c4a585b26d4cee01cfffdcd0": {
+    "source": "3c6e3a46492cf01024bcf0ce9a8eabb1faeec5c3c4a585b26d4cee01cfffdcd0.png",
+    "sha256": "3c6e3a46492cf01024bcf0ce9a8eabb1faeec5c3c4a585b26d4cee01cfffdcd0",
+    "width": 888,
+    "height": 812,
+    "output": "manual-plan-3c6e3a46492cf01024bcf0ce9a8eabb1faeec5c3c4a585b26d4cee01cfffdcd0.svg",
+    "viewBox": "0 0 888 812",
+    "method": "manual-vector"
+  },
+  "70d095ce6c03afe30eb2f3fcb0de627d5049702573747a8b05cf7155b789669e": {
+    "source": "70d095ce6c03afe30eb2f3fcb0de627d5049702573747a8b05cf7155b789669e.png",
+    "sha256": "70d095ce6c03afe30eb2f3fcb0de627d5049702573747a8b05cf7155b789669e",
+    "width": 477,
+    "height": 637,
+    "output": "manual-plan-70d095ce6c03afe30eb2f3fcb0de627d5049702573747a8b05cf7155b789669e.svg",
+    "viewBox": "0 0 477 637",
+    "method": "manual-vector"
+  },
+  "8d85c1980d77341476a3188675303573116c3ad4e0203970465801e0a1cd1166": {
+    "source": "8d85c1980d77341476a3188675303573116c3ad4e0203970465801e0a1cd1166.png",
+    "sha256": "8d85c1980d77341476a3188675303573116c3ad4e0203970465801e0a1cd1166",
+    "width": 862,
+    "height": 825,
+    "output": "manual-plan-8d85c1980d77341476a3188675303573116c3ad4e0203970465801e0a1cd1166.svg",
+    "viewBox": "0 0 862 825",
+    "method": "manual-vector"
+  }
+}

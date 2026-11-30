@@ -1,0 +1,130 @@
+{
+  "version": "unreal-final-2026-11-03",
+  "sourceWorld": "TheTowers_RuntimeReviewV2",
+  "sourceMapSHA256": "6c05555410fad2afc1de5387d18e51ef05a8707433a4e4d9bcfe8a735283d676",
+  "sourceWorldYawDegrees": -13.659857844641207,
+  "coordinateSystem": "metres, Y-up; source world yaw removed at runtime before geographic placement",
+  "files": [
+    {
+      "file": "bmw-m4.glb",
+      "bytes": 863476,
+      "sha256": "553754a984ece70d422548b01dd9bdfceab6180cca066f74b1d65a32f30b6570"
+    },
+    {
+      "file": "bmw-sedan.glb",
+      "bytes": 2142816,
+      "sha256": "b0bccfe3a437bc3ef74338006d8e8259862551bcc6499d2974ee60e397d99cb4"
+    },
+    {
+      "file": "child-01.glb",
+      "bytes": 646736,
+      "sha256": "b8050655e247011046445ff984e2af4cbcfeecac2c77e00fc8b856a49ba60460"
+    },
+    {
+      "file": "child-02.glb",
+      "bytes": 644824,
+      "sha256": "d3dd3d36c6220c6ef706368855d9b7fa750ae3740b06882b9662b9798c050447"
+    },
+    {
+      "file": "child-03.glb",
+      "bytes": 651584,
+      "sha256": "7b2bc0d1ae0c1bd8b4fd112d8996514ca86edf670d3a826da82d41076e5e8e57"
+    },
+    {
+      "file": "grass-0.glb",
+      "bytes": 8648,
+      "sha256": "4fa862f0b4f4b5556371add56e8acc9264a250a48a9efe3e0cba4786ad37a490"
+    },
+    {
+      "file": "grass-1.glb",
+      "bytes": 8648,
+      "sha256": "4bb1ab498e0789eb7e79246631fdd24e11daab04379d6f2131972b8ac0e37820"
+    },
+    {
+      "file": "grass-2.glb",
+      "bytes": 8648,
+      "sha256": "0f59fd74708887a17bd052b4060395ecb0f1ca459d69f717297542bc7ef1bb34"
+    },
+    {
+      "file": "grass-base.glb",
+      "bytes": 12800,
+      "sha256": "a706c034376c3059bf3ed549049e9dbef2205cc836eed11a3397684401f74f39"
+    },
+    {
+      "file": "grass-instances.json",
+      "bytes": 454054,
+      "sha256": "922e53ec3a4fe8fd348401507f85d7e810521cc862ac1d65d3740c3f69de16bf"
+    },
+    {
+      "file": "mercedes.glb",
+      "bytes": 1089468,
+      "sha256": "e8b83f0dd0a47190648bab33a37b889ec4f6bf8a5447b394116e37fabda2a6c0"
+    },
+    {
+      "file": "parent-idle.glb",
+      "bytes": 416280,
+      "sha256": "97298f8c02384751af275b1f0198cb6653da487079decf431885b2b5013a3960"
+    },
+    {
+      "file": "parent-walk.glb",
+      "bytes": 570976,
+      "sha256": "c7859d6525b431a839413750c7e36e4ed088a22bf111be6d97e67c46dae2be16"
+    },
+    {
+      "file": "parking-placements.json",
+      "bytes": 5774,
+      "sha256": "2512903f724bb3f9a79b40e332aac82ba15fc90ce1e8367c0fb12ac432b712b1"
+    },
+    {
+      "file": "parking.glb",
+      "bytes": 233132,
+      "sha256": "69e6afe18a41e06acd26e8bb48731a40c7d03357197c88c963b6cf913d572c66"
+    },
+    {
+      "file": "site.glb",
+      "bytes": 2224188,
+      "sha256": "2a217a5c12d828f0a0a349fecdabe7e396035cdd763406056150e1e106e49893"
+    },
+    {
+      "file": "tower-A.glb",
+      "bytes": 4010560,
+      "sha256": "5a0b12618c076f53264fe3960b5a52a5fe092ca15b41017daeb7e71ba767024b"
+    },
+    {
+      "file": "tower-B.glb",
+      "bytes": 3294084,
+      "sha256": "ee21c692fb9e4fddddf946769a68bef062bfd13d1839e4e62c6e92293eecfec6"
+    },
+    {
+      "file": "toyota-rav4.glb",
+      "bytes": 901168,
+      "sha256": "c734e82cad8c0ab2eec5630b59bda70ad47bfedf55f51350c9113a5a1e2b262e"
+    },
+    {
+      "file": "toyota-supra.glb",
+      "bytes": 881900,
+      "sha256": "ff25915effe892a0bed4b25f5cd1d1355f78c1f18452d216e32717c3eec6af14"
+    },
+    {
+      "file": "trees.glb",
+      "bytes": 1837224,
+      "sha256": "15e0038b5d8010c176c2476e2a24b351853cfb7ce34c8dcb0a186c9f5cd3e57c"
+    }
+  ],
+  "totalGLBBytes": 16415920.0,
+  "grassInstances": 2403,
+  "grassSampling": "Every 128th original HISM instance, three source prototypes, native placements",
+  "optimization": "Meshopt, WebP, native tree instances, simplified vehicle meshes, GPU-instanced mixed fleet. Quantized positions expanded to Float32 before world-space batching. Tower upper geometry retained; first residential facade band replaced from next typical floor.",
+  "excluded": "Unreal skeletal exporter crashed on previous turn. Children now loaded directly from original project GLBs with 53-joint rigs and original animation tracks; no Unreal restart or source-map modification.",
+  "currentRevision": "2026-11-04-children-fleet-access",
+  "siteCorrections": [
+    "Ground/access actors keep original site-local orientation",
+    "AR6 pedestrian ramp restored",
+    "B stone uses A stone finish",
+    "First residential window band 5.2–8.2m copied from next typical band 8.2–11.2m in both towers",
+    "22 parked cars and street traffic replaced with mixed BMW M4 / Mercedes-AMG GT / Toyota Supra"
+  ],
+  "revision": "2026-11-04-landscape-interiors-life",
+  "updated_at": "2026-11-04",
+  "totalBytes": 20906988
+}
