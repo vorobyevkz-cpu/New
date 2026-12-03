@@ -1,0 +1,1 @@
+import{c as h}from"./laptop-layout-refinement-BBCLuosX.js";const o=h("Minus",[["path",{d:"M5 12h14",key:"1ays0h"}]]);function M([d,i],e){let t=!1;for(let s=0,a=e.length-1;s<e.length;a=s++){const[c,n]=e[s],[f,r]=e[a];n>i!=r>i&&d<(f-c)*(i-n)/(r-n)+c&&(t=!t)}return t}export{o as M,M as i};
