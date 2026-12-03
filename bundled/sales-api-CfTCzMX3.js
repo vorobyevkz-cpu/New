@@ -1,1 +1,4 @@
-const t={},s=(t?.VITE_TOWERS_API_ORIGIN||"").replace(/\/+$/,""),a=/(?:^|\.)github\.io$/i.test(globalThis.location?.hostname||""),e=!!s||!a,i=o=>s+o;export{i as a,e as s};
+const origin = "https://the-towers-sales.the-towers-experience.workers.dev";
+const available = true;
+const url = path => origin + path;
+export {url as a, available as s};
