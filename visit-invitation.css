@@ -1,0 +1,16 @@
+.visit-invite {
+  position:fixed;z-index:29;right:clamp(16px,3vw,48px);bottom:24px;
+  box-sizing:border-box;width:min(342px,calc(100% - 32px));padding:23px 26px 20px;
+  color:#18262c;background:#f7f3ed;border:1px solid #dad3c8;border-radius:16px;
+  box-shadow:0 9px 36px #15212c24;font:inherit;
+}
+.visit-invite[hidden]{display:none}
+.visit-invite h2{margin:0 30px 8px 0;font:650 22px/1.13 Inter,Arial,sans-serif;letter-spacing:-.045em;color:#18262c}
+.visit-invite p{margin:0 12px 15px 0;font:400 14px/1.45 Inter,Arial,sans-serif;color:#47545a}
+.visit-invite__close,.visit-invite__cta{border:0;cursor:pointer;font-family:inherit}
+.visit-invite__close{position:absolute;top:4px;right:4px;width:44px;height:44px;background:transparent;color:#546168;font-size:24px}
+.visit-invite__cta{padding:11px 20px;min-height:44px;background:#a84029;color:white;font-weight:650;border-radius:8px}
+.visit-invite button:focus-visible{outline:2px solid #17232c;outline-offset:2px}
+@media(max-width:760px){.visit-invite{right:16px;bottom:calc(84px + env(safe-area-inset-bottom));padding:18px 20px 16px}.visit-invite h2{font-size:20px}}
+@media(prefers-reduced-motion:no-preference){.visit-invite{animation:visit-invite-appear .28s ease-out}@keyframes visit-invite-appear{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}}
+@media print{.visit-invite{display:none!important}}
